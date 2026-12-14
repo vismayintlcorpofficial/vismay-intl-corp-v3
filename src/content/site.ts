@@ -60,8 +60,8 @@ export const about = {
 export const mission = {
   title: "Our mission",
   body: [
-    "Our mission is to transform how people live and work by developing dependable, cutting-edge technology products that boost efficiency, connectivity, and convenience.",
-    "We work hard to provide innovative solutions that enable people, organizations, and communities to prosper in the digital era.",
+    "To deliver cutting-edge technology, innovative products, and exceptional lifestyle experiences across karaoke, music and audio, gaming, digital technology, personal care, and emerging consumer categories.",
+    "Through strong partnerships, customer-centric solutions, and continuous innovation, we make technology more accessible and everyday living more enjoyable.",
   ],
   image: "/images/whoWeAre/ourMission.webp",
 };
@@ -69,8 +69,7 @@ export const mission = {
 export const vision = {
   title: "Our vision",
   body: [
-    "Our vision is to be the leading provider of technology products that seamlessly integrate into people’s lives, enabling them to unlock their full potential.",
-    "We envision a future where our products are at the forefront of technological advancement, empowering individuals to connect, create, and thrive. We aim to shape the digital landscape and make a positive impact on society.",
+    "To be a leading and trusted provider of innovative technology, entertainment, and lifestyle solutions, enriching lives and shaping the way people experience the future.",
   ],
   image: "/images/whoWeAre/ourVision.webp",
 };
